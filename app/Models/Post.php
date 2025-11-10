@@ -8,10 +8,12 @@ class Post extends Model
 {
     protected $fillable = [
         'id',
-        'name',
+        'title',
         'slug',
         'content',
-        'image'
+        'image',
+        'user_id',
+        'category_id',
         ];
     public function category() {
         return $this->belongsTo(Category::class);
