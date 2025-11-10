@@ -13,6 +13,7 @@ class Dashboard extends Component
     public $contadorCategories;
     public $contadorPosts;
 
+
     // 🟡 Se ejecuta al iniciar el componente
     public function mount()
     {
